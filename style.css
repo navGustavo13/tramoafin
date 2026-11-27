@@ -14,3 +14,27 @@ a{color:var(--accent)}
 ul{padding-left:1.2em}
 nav{margin-top:32px;font-size:.95rem}
 nav a{margin-right:16px}
+
+/* ---- Marketing ---- */
+.mk main{max-width:none;padding:0}
+.hero{background:linear-gradient(135deg,#073ea0,#1076fa);color:#fff;padding:56px 20px 64px;text-align:center}
+.hero img.app{width:112px;height:112px;border-radius:25px;box-shadow:0 12px 32px rgba(0,20,60,.35)}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:24px auto 12px;max-width:760px;letter-spacing:-.02em}
+.hero p{font-size:1.2rem;opacity:.9;max-width:620px;margin:0 auto}
+.badge{display:inline-block;margin-top:28px;padding:12px 22px;border-radius:999px;background:#fff;color:#073ea0;font-weight:600;text-decoration:none}
+.lang{position:absolute;top:16px;right:20px}
+.lang a{color:#fff;opacity:.85;font-size:.95rem}
+.wrap{max-width:960px;margin:0 auto;padding:48px 20px}
+.wrap h2{font-size:1.6rem;margin:0 0 20px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.grid .card{margin:0}
+.card .ic{font-size:1.6rem}
+.card h3{margin:8px 0 6px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.split{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:center}
+@media (max-width:720px){.split{grid-template-columns:1fr}.split img{margin:0 auto}}
+.split img{width:100%;max-width:300px;border-radius:36px;box-shadow:0 16px 40px rgba(0,0,0,.18)}
+ol.steps{padding-left:1.2em}ol.steps li{margin:0 0 12px}
+.privacy{background:var(--card);border-radius:20px;padding:28px}
+footer{text-align:center;padding:32px 20px 48px;font-size:.9rem;color:var(--muted)}
+footer a{margin:0 10px}
