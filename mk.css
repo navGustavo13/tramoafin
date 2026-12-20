@@ -72,3 +72,4 @@
 .cta .store{border-color:color-mix(in srgb,var(--fg) 20%,transparent)}
 footer{text-align:center;padding:36px 20px 52px;font-size:.9rem;color:var(--muted);border-top:1px solid color-mix(in srgb,var(--fg) 8%,transparent)}
 footer a{margin:0 10px}
+.store.live{cursor:pointer;transition:transform .15s}.store.live:hover{transform:translateY(-2px)}
